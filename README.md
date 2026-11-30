@@ -51,7 +51,7 @@ BCA 2nd Year | AIML Student
 To understand and implement Machine Learning concepts through practical experiments.
 
 ## 👩‍💻 Author
-BCA 2nd Year | AIML Student
+BCA 2nd Year | AIML Student |
 | LM 17-18 | Regression Models | LM_17,18.ipynb |
 | LM 19-20 | Clustering Models | LM_19,20.ipynb |
 | LM 21-22 | Reinforcement Learning | LM_21,22.ipynb |
