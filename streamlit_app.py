@@ -6,7 +6,9 @@ st.write("Welcome to my ML Lab Projects!")
 
 st.header("About Me")
 
-st.write("I am a BCA 2nd Year AIML student.")
+st.write("Hi, I am Tulsi.")
+st.write("I am a BCA 2nd Year student specializing in Artificial Intelligence and Machine Learning (AIML).")
+
 
 st.header("My Skills")
 
