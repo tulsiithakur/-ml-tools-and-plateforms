@@ -7,8 +7,6 @@ Original file is located at
     https://colab.research.google.com/drive/1ZeSva6iTZJIGSaVdP_iq5HuPuF0VPOF2
 """
 
-from google.colab import drive
-drive.mount('/content/drive')
 
 import pandas as pd
 
